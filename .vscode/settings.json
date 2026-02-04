@@ -1,0 +1,22 @@
+{
+    "files.associations": {
+        "*.sql": "sql"
+    },
+    "editor.formatOnSave": true,
+    "[sql]": {
+        "editor.defaultFormatter": "mtxr.sqltools"
+    },
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "Local SQLite",
+            "database": "${workspaceFolder}/sql/database.db"
+        }
+    ],
+    "python.testing.pytestEnabled": true,
+    "python.testing.pytestArgs": [
+        "tests"
+    ],
+    "python.testing.unittestEnabled": false
+}
